@@ -26,6 +26,9 @@ h2 em{font-style:normal;color:var(--red)}
 .rv.on{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.btn::before,.dot{animation:none!important}html{scroll-behavior:auto}}
 
+/* destaque tipo marca-texto */
+.hl{background:var(--red);color:#fff;padding:0 .12em;border-radius:3px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+
 /* barra topo */
 .top{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(8,0,0,.97);border-bottom:1px solid rgba(193,18,31,.25);padding:11px 12px;display:flex;justify-content:center;align-items:center;gap:8px;font-size:11px;font-weight:600;letter-spacing:.6px;text-transform:uppercase;color:#d6d6d6;text-align:center}
 .dot{width:7px;height:7px;border-radius:50%;background:var(--red);box-shadow:0 0 8px var(--red);animation:pd 1.6s infinite alternate;flex-shrink:0}
@@ -41,15 +44,13 @@ h2 em{font-style:normal;color:var(--red)}
 /* hero */
 .hero{padding:44px 0 0;text-align:center}
 .kick{display:inline-block;font:400 22px var(--h);letter-spacing:4px;color:var(--red);margin-bottom:14px}
-.hero h1{font-size:52px;line-height:.95;margin-bottom:20px}
+.hero h1{font-size:52px;line-height:1.05;margin-bottom:20px}
 .hero .lead{max-width:390px;margin:0 auto 26px}
 .bul{list-style:none;text-align:left;margin:0 0 26px;border:1px solid var(--bdr);border-radius:8px;background:rgba(193,18,31,.05);padding:20px 18px}
 .bul .ttl{font:400 20px var(--h);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:14px;color:#fff}
 .bul li{display:flex;gap:12px;align-items:flex-start;font-size:14.5px;line-height:1.5;color:#e2e2e2;margin-bottom:12px}
 .bul li:last-child{margin-bottom:0}
 .bul li svg{color:var(--red2);stroke-width:3;margin-top:3px}
-.mini{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 16px;margin-top:16px;font-size:11.5px;color:var(--sec)}
-.mini span{display:flex;align-items:center;gap:6px}.mini svg{color:var(--red2);width:14px;height:14px}
 
 /* listas / cards */
 .pain{list-style:none;display:flex;flex-direction:column;gap:12px;margin-top:22px}
@@ -70,6 +71,8 @@ h2 em{font-style:normal;color:var(--red)}
 .card ul{list-style:none}
 .card li{display:flex;gap:10px;font-size:14px;line-height:1.55;color:#d6d6d6;margin-bottom:9px}
 .card li svg{color:var(--red2);stroke-width:3;margin-top:3px;width:14px;height:14px}
+.card.bonus{border-color:rgba(217,174,85,.4);background:rgba(217,174,85,.04)}
+.card.bonus h3{color:var(--gold)}
 .cta-box{text-align:center}.cta-box p{margin-bottom:20px}
 
 /* prova social */
@@ -98,6 +101,7 @@ h2 em{font-style:normal;color:var(--red)}
 .inc{list-style:none;margin-bottom:26px}
 .inc li{display:flex;gap:12px;font-size:14.5px;color:#e2e2e2;padding:12px 0;border-bottom:1px solid var(--bd)}
 .inc li:last-child{border:0}.inc svg{color:var(--red2);stroke-width:3;margin-top:3px}
+.inc small{display:block;font-size:12.5px;color:var(--sec);font-weight:300;margin-top:3px}
 .offer{background:#080606;border:1px solid var(--red);border-radius:10px;padding:34px 22px;text-align:center;box-shadow:0 20px 60px rgba(193,18,31,.12)}
 .badge{display:inline-block;background:rgba(193,18,31,.1);border:1px solid var(--bdr);color:var(--red2);font-size:11px;font-weight:600;letter-spacing:1.2px;text-transform:uppercase;padding:6px 14px;border-radius:20px;margin-bottom:18px}
 .old{display:flex;align-items:center;justify-content:center;gap:10px;font-size:15px;color:#999}
@@ -124,7 +128,18 @@ h2 em{font-style:normal;color:var(--red)}
 .fa p{padding-bottom:22px}
 .fi.on .fa{max-height:360px}.fi.on .fq svg{transform:rotate(45deg)}
 
+/* urgência */
+.urg{text-align:center;padding:10px 0}
+.urg h2{font-size:40px;margin-bottom:16px}
+.urg .lead{color:#e2e2e2;font-size:17px;font-weight:400;margin-bottom:18px}
+.urg .now{display:inline-block;font:400 34px var(--h);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:30px}
+
+/* rodapé de confiança */
 .foot{text-align:center;border-top:1px solid var(--bd);margin-top:70px;padding-top:34px}
+.foot .brand{font:400 26px var(--h);letter-spacing:3px;color:#fff;margin-bottom:18px}
+.foot .brand em{font-style:normal;color:var(--red)}
+.foot .about{font-size:12px;color:#8a8a8a;line-height:1.7;margin-bottom:14px;text-transform:none;letter-spacing:0;font-weight:300}
+.foot .legal{font-size:12.5px;color:#cfcfcf;font-weight:600;letter-spacing:.6px;text-transform:uppercase;margin:24px 0}
 .foot p{font-size:11px;color:#555;line-height:1.6;margin-bottom:10px;text-transform:uppercase;letter-spacing:.8px}
 .foot a{color:#777;text-decoration:none}
 .stk{position:fixed;left:0;right:0;bottom:0;z-index:100;background:rgba(5,4,4,.97);border-top:1px solid rgba(193,18,31,.2);padding:14px 22px calc(14px + env(safe-area-inset-bottom,0px));transform:translateY(100%);transition:transform .45s ease}
@@ -157,17 +172,16 @@ try{fbq('init','4635192300140692');fbq('track','PageView');fbq('trackCustom','Fr
 <!-- HERO -->
 <section class="hero rv on">
   <span class="kick">CÓDIGO DA ATRAÇÃO</span>
-  <h1>Decodifique os sinais que ela nem sabe que está dando</h1>
-  <p class="lead">Pare de deixar a interpretação ao acaso. Aprenda a ler o interesse real, conduzir a conversa e chegar ao encontro — sem parecer carente e sem decorar frase pronta.</p>
+  <h1><span class="hl">Decodifique os sinais que ela nem sabe</span> que está dando</h1>
+  <p class="lead">Pare de cometer os erros que fazem ela perder o interesse. Aprenda a ler os sinais reais e a chegar ao primeiro encontro — sem parecer carente e sem estragar tudo.</p>
   <ul class="bul">
     <li class="ttl" style="display:block">Com o Código da Atração você vai:</li>
+    <li><svg class="i"><use href="#ck"/></svg>Parar de parecer emocionado demais e afastar quem você quer</li>
     <li><svg class="i"><use href="#ck"/></svg>Saber se ela está interessada de verdade — ou só sendo educada</li>
-    <li><svg class="i"><use href="#ck"/></svg>Sair do "oi, tudo bem?" e chegar ao convite sem travar</li>
-    <li><svg class="i"><use href="#ck"/></svg>Responder quando a conversa esfria, sem parecer carente</li>
-    <li><svg class="i"><use href="#ck"/></svg>Deixar de ser o "amigo" e passar a ser a opção</li>
+    <li><svg class="i"><use href="#ck"/></svg>Deixar de mandar mensagem toda hora e de parecer carente</li>
+    <li><svg class="i"><use href="#ck"/></svg>Chegar ao primeiro encontro sem estragar tudo</li>
   </ul>
   <a href="#oferta" class="btn">Quero acessar agora <svg class="i"><use href="#ar"/></svg></a>
-  <div class="mini"><span><svg class="i"><use href="#zp"/></svg>Acesso imediato</span><span><svg class="i"><use href="#cc"/></svg>Pagamento único</span><span><svg class="i"><use href="#sh"/></svg>7 dias de garantia</span></div>
 </section>
 
 <div class="div"></div>
@@ -191,9 +205,9 @@ try{fbq('init','4635192300140692');fbq('track','PageView');fbq('trackCustom','Fr
 <section class="rv">
   <h2>O que muda <em>na prática</em></h2>
   <div class="tl">
-    <div><h4>Você ganha postura</h4><p>Para de buscar a aprovação dela. Seu tom fica mais calmo e sua presença muda antes mesmo de você abrir a boca.</p></div>
-    <div><h4>Você ganha leitura</h4><p>Passa a notar o que ela não diz — um olhar mais longo, uma resposta mais rápida — e sabe quando avançar e quando recuar.</p></div>
-    <div><h4>Você ganha condução</h4><p>A conversa flui, ela participa de verdade e o convite para sair surge de forma natural, sem forçar.</p></div>
+    <div><h4>Você para de afastá-la</h4><p>Entende os erros que fazem ela perder o interesse — o excesso de emoção, as mensagens toda hora, a carência — e deixa de cometê-los sem perceber.</p></div>
+    <div><h4>Você ganha leitura</h4><p>Passa a notar os sinais de interesse que ela dá — e sabe quando avançar e quando recuar.</p></div>
+    <div><h4>Você chega ao encontro</h4><p>Vai para o primeiro encontro sabendo o que fazer e o que evitar, sem estragar o que foi construído até ali.</p></div>
   </div>
 </section>
 
@@ -203,34 +217,40 @@ try{fbq('init','4635192300140692');fbq('track','PageView');fbq('trackCustom','Fr
 <section class="rv">
   <h2>O que você leva <em>em cada módulo</em></h2>
   <div class="card">
-    <h3>Módulo 1 · Arquitetura de Valor</h3>
-    <p class="sub">Sua base: postura e segurança.</p>
-    <p class="get">Você vai conseguir</p>
+    <h3>Módulo 1 · Os Erros Que Fazem Ela Perder o Interesse</h3>
+    <p class="sub">5 aulas em texto.</p>
+    <p class="get">O que você vai aprender</p>
     <ul>
-      <li><svg class="i"><use href="#ck"/></svg>Eliminar o comportamento carente que sabota os primeiros minutos</li>
-      <li><svg class="i"><use href="#ck"/></svg>Transmitir segurança antes mesmo de falar</li>
-      <li><svg class="i"><use href="#ck"/></svg>Evitar o erro de postura que derruba sua autoridade na hora</li>
+      <li><svg class="i"><use href="#ck"/></svg>O erro de parecer emocionado demais</li>
+      <li><svg class="i"><use href="#ck"/></svg>Como homens afastam mulheres sem perceber</li>
+      <li><svg class="i"><use href="#ck"/></svg>O problema de mandar mensagem toda hora</li>
+      <li><svg class="i"><use href="#ck"/></svg>Como não parecer carente</li>
+      <li><svg class="i"><use href="#ck"/></svg>A diferença entre interesse e obsessão</li>
     </ul>
   </div>
   <div class="card">
-    <h3>Módulo 2 · Decodificação</h3>
-    <p class="sub">Sua leitura: o que ela realmente quer dizer.</p>
+    <h3>Módulo 2 · Como Ler os Sinais de Interesse</h3>
+    <p class="sub">5 aulas em texto.</p>
     <p class="get">Você vai conseguir</p>
     <ul>
       <li><svg class="i"><use href="#ck"/></svg>Diferenciar interesse real de simples educação</li>
+      <li><svg class="i"><use href="#ck"/></svg>Perceber os sinais que ela dá sem dizer nada</li>
       <li><svg class="i"><use href="#ck"/></svg>Identificar o momento certo de dar o próximo passo</li>
-      <li><svg class="i"><use href="#ck"/></svg>Usar a "Regra do Contato Visual" a seu favor</li>
     </ul>
   </div>
   <div class="card">
-    <h3>Módulo 3 · Tensão e Polaridade</h3>
-    <p class="sub">Sua condução: da conversa morna ao encontro.</p>
+    <h3>Módulo 3 · Primeiro Encontro Sem Estragar Tudo</h3>
+    <p class="sub">5 aulas em texto.</p>
     <p class="get">Você vai conseguir</p>
     <ul>
-      <li><svg class="i"><use href="#ck"/></svg>Sair do "bom dia, boa noite" e deixar a conversa interessante</li>
-      <li><svg class="i"><use href="#ck"/></svg>Criar tensão por mensagem sem soar desesperado</li>
-      <li><svg class="i"><use href="#ck"/></svg>Puxar a conversa para um encontro real sem travar</li>
+      <li><svg class="i"><use href="#ck"/></svg>Chegar ao primeiro encontro seguro do que fazer</li>
+      <li><svg class="i"><use href="#ck"/></svg>Evitar os erros que derrubam tudo no primeiro encontro</li>
+      <li><svg class="i"><use href="#ck"/></svg>Sair do encontro com ela querendo te ver de novo</li>
     </ul>
+  </div>
+  <div class="card bonus">
+    <h3>Módulo Bônus · As 48 Leis do Poder</h3>
+    <p class="sub">Conteúdo extra incluso no seu acesso.</p>
   </div>
 </section>
 
@@ -292,9 +312,10 @@ try{fbq('init','4635192300140692');fbq('track','PageView');fbq('trackCustom','Fr
 <section class="rv">
   <h2>Tudo isso <em>em um só acesso</em></h2>
   <ul class="inc">
-    <li><svg class="i"><use href="#ck"/></svg>Módulo 1 — Arquitetura de Valor</li>
-    <li><svg class="i"><use href="#ck"/></svg>Módulo 2 — Decodificação</li>
-    <li><svg class="i"><use href="#ck"/></svg>Módulo 3 — Tensão e Polaridade</li>
+    <li><svg class="i"><use href="#ck"/></svg><span>Módulo 1 — Os Erros Que Fazem Ela Perder o Interesse<small>5 aulas</small></span></li>
+    <li><svg class="i"><use href="#ck"/></svg><span>Módulo 2 — Como Ler os Sinais de Interesse<small>5 aulas</small></span></li>
+    <li><svg class="i"><use href="#ck"/></svg><span>Módulo 3 — Primeiro Encontro Sem Estragar Tudo<small>5 aulas</small></span></li>
+    <li><svg class="i"><use href="#ck"/></svg><span>Módulo Bônus — As 48 Leis do Poder</span></li>
     <li><svg class="i"><use href="#ck"/></svg>Área de membros com acesso imediato</li>
   </ul>
 
@@ -333,11 +354,26 @@ try{fbq('init','4635192300140692');fbq('track','PageView');fbq('trackCustom','Fr
   <div class="fi"><button class="fq" aria-expanded="false">É seguro comprar? Vou receber mesmo?<svg class="i"><use href="#pu"/></svg></button><div class="fa"><p>Sim. O pagamento acontece no checkout da Kirvano, plataforma que processa a compra — os dados do seu cartão ficam com ela, não conosco. Assim que o pagamento é confirmado, o acesso chega no e-mail usado na compra (olhe também o spam e a aba Promoções). E você ainda tem 7 dias de garantia: se não gostar, pede o reembolso.</p></div></div>
   <div class="fi"><button class="fq" aria-expanded="false">O acesso é imediato?<svg class="i"><use href="#pu"/></svg></button><div class="fa"><p>Sim. Confirmado o pagamento (Pix ou cartão), o acesso é enviado automaticamente para o seu e-mail.</p></div></div>
   <div class="fi"><button class="fq" aria-expanded="false">Posso parcelar?<svg class="i"><use href="#pu"/></svg></button><div class="fa"><p>Pode. É pagamento único — não é assinatura. Você paga à vista no Pix ou em 2x de R$ 7,35 no cartão.</p></div></div>
-  <div class="fi"><button class="fq" aria-expanded="false">Qual o formato do conteúdo?<svg class="i"><use href="#pu"/></svg></button><div class="fa"><p>Guia 100% digital, para consumir de forma rápida e discreta no celular, tablet ou computador.</p></div></div>
-  <div class="fi"><button class="fq" aria-expanded="false">Funciona para quem é introvertido?<svg class="i"><use href="#pu"/></svg></button><div class="fa"><p>Sim. O método não pede que você finja ser extrovertido — ele ensina a usar seu lado observador para ler melhor as situações e conduzir a conversa com calma.</p></div></div>
+  <div class="fi"><button class="fq" aria-expanded="false">Qual o formato do conteúdo?<svg class="i"><use href="#pu"/></svg></button><div class="fa"><p>São aulas em texto, organizadas em 3 módulos com 5 aulas cada, mais o módulo bônus As 48 Leis do Poder. Tudo na área de membros, para ler de forma rápida e discreta no celular, tablet ou computador.</p></div></div>
+  <div class="fi"><button class="fq" aria-expanded="false">Funciona para quem é introvertido?<svg class="i"><use href="#pu"/></svg></button><div class="fa"><p>Sim. O método não pede que você finja ser extrovertido — ele ensina a usar seu lado observador para ler melhor os sinais e agir com calma.</p></div></div>
 </section>
 
+<div class="div"></div>
+
+<!-- URGÊNCIA -->
+<section class="urg rv">
+  <h2><em>Você está a poucos minutos</em> de parar de afastar quem você quer</h2>
+  <p class="lead">Não é amanhã, não é semana que vem.</p>
+  <span class="now"><span class="hl">É ainda hoje.</span></span>
+  <a href="#oferta" class="btn">Quero começar agora <svg class="i"><use href="#ar"/></svg></a>
+</section>
+
+<!-- RODAPÉ DE CONFIANÇA: preencha RAZÃO SOCIAL e CNPJ com os dados reais da empresa. -->
 <footer class="foot">
+  <div class="brand">Homem De <em>Presença</em></div>
+  <p class="about">O Homem De Presença é um projeto com o objetivo de ajudar homens a desenvolver postura, ler sinais de interesse e se relacionar com mais segurança por meio de conteúdos digitais. Não prometemos nem garantimos resultados: o que você vai alcançar depende da sua aplicação, do seu contexto e de fatores que estão além do nosso controle.</p>
+  <p class="about">Este produto é comercializado com o apoio da Kirvano, plataforma responsável pelo processamento do pagamento. A Kirvano não realiza controle editorial prévio dos produtos que comercializa e não avalia a tecnicidade nem a experiência de quem os produz. A existência de um produto e sua aquisição pela plataforma não devem ser consideradas garantia de qualidade do conteúdo ou de resultado.</p>
+
   <p>Homem De Presença © 2026. Todos os direitos reservados.</p>
   <p>Este site não faz parte do site do Facebook ou da Meta Platforms, Inc. Além disso, este site NÃO é endossado pelo Facebook de nenhuma maneira.</p>
   <p><a href="https://HomemDePresenca.github.io/TermosdeUso">Termos de Uso</a> | <a href="https://HomemDePresenca.github.io/PoliticadePrivacidade">Política de Privacidade</a></p>
