@@ -1944,5 +1944,13 @@
         window.addEventListener('scroll', handleStickyVisibility, { passive: true });
         window.addEventListener('load', () => { initCountdown(); revealOnScroll(); initProofCarousel(); });
     </script>
+<script>
+/* Pixel: Iniciar finalização da compra ao clicar em qualquer botão do checkout */
+document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('a[href*="pay.kirvano.com"]') : null;
+    if (!a) return;
+    try { fbq('track', 'InitiateCheckout', { value: 14.90, currency: 'BRL' }); } catch (err) {}
+}, true);
+</script>
 </body>
 </html>
